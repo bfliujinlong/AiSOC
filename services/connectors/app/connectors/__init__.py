@@ -18,6 +18,7 @@ from typing import TYPE_CHECKING
 
 from app.connectors.abnormal_security import AbnormalSecurityConnector
 from app.connectors.ai_gateway import AIGatewayConnector
+from app.connectors.aliyun_actiontrail import AliyunActionTrailConnector
 from app.connectors.auditd import AuditdConnector
 from app.connectors.auth0 import Auth0Connector
 from app.connectors.aws_cloudtrail import AWSCloudTrailConnector
@@ -127,6 +128,7 @@ _CONNECTOR_CLASSES: tuple[type[BaseConnector], ...] = (
     RipplingConnector,
     MicrosoftIntuneConnector,
     BambooHRConnector,
+    AliyunActionTrailConnector,
     AWSCloudTrailConnector,
     AWSCloudTrailS3Connector,
     AWSGuardDutyConnector,
@@ -269,6 +271,7 @@ __all__ = [
     "AWSGuardDutyConnector",
     "AWSSecurityHubConnector",
     "AWSVPCFlowLogsConnector",
+    "AliyunActionTrailConnector",
     "AbnormalSecurityConnector",
     "Auth0Connector",
     "AuditdConnector",

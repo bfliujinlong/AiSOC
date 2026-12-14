@@ -10,8 +10,8 @@
     "aliases": 2,
     "canonical-fold": 5,
     "profile": 7,
-    "registry": 98,
-    "total": 110
+    "registry": 99,
+    "total": 111
   },
   "generatedFrom": [
     "services/connectors/app/connectors/__init__.py",
@@ -23,6 +23,7 @@
     "ai_guardrail",
     "ai_runtime",
     "aisoc_sample",
+    "aliyun_actiontrail",
     "auditd",
     "auth0",
     "aws_cloudtrail",
@@ -135,6 +136,7 @@
     "ai_guardrail": "profile",
     "ai_runtime": "profile",
     "aisoc_sample": "profile",
+    "aliyun_actiontrail": "registry",
     "auditd": "registry",
     "auth0": "registry",
     "aws_cloudtrail": "registry",

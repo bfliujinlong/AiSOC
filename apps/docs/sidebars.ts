@@ -96,6 +96,7 @@ const sidebars: SidebarsConfig = {
         "connectors/agentmetry",
         "connectors/abnormal_security",
         "connectors/ai-gateway",
+        "connectors/aliyun-actiontrail",
         "connectors/auditd",
         "connectors/auth0",
         "connectors/aws-cloudtrail",

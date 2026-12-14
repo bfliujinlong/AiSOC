@@ -253,6 +253,12 @@ class TestUnorderedSourcesDoNotCarryAWatermark:
         # CreateUser was seen to become queryable after a CreateAccessKey made
         # three seconds later. See tests/test_aws_cloudtrail_late_delivery.py.
         "aws_cloudtrail": ("EventId",),
+        # ActionTrail's event history is queried by event time, but a call only
+        # appears once it is delivered — the service says "usually" within
+        # seconds and offers no guarantee. The allow-list poll re-reads a
+        # delivery-lag overlap on every run, so the cursor is the set of
+        # eventIds rather than an event-time watermark.
+        "aliyun_actiontrail": ("eventId",),
         "aws_cloudtrail_s3": ("object_key",),
         "gcp_pubsub": ("record_id",),
     }

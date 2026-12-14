@@ -6,12 +6,13 @@
 > async coroutines, valid capabilities, secret fields marked `secret`).
 > Live-vendor sandbox smoke is a separate wave; this gates the contract.
 
-**98 / 98 connectors conform** to the runtime contract.
+**99 / 99 connectors conform** to the runtime contract.
 
 | connector | category | fields | vaulted | caps | test_connection | fetch_alerts | normalize |
 |-----------|----------|-------:|--------:|-----:|:---------------:|:------------:|:---------:|
 | abnormal_security | saas | 2 | 1 | 3 | ✅ | ✅ | ✅ |
 | ai_gateway | ai | 4 | 1 | 0 | ✅ | ✅ | ✅ |
+| aliyun_actiontrail | cloud | 6 | 2 | 2 | ✅ | ✅ | ✅ |
 | auditd | edr | 3 | 0 | 2 | ✅ | ✅ | ✅ |
 | auth0 | iam | 3 | 1 | 3 | ✅ | ✅ | ✅ |
 | aws_cloudtrail | cloud | 5 | 1 | 1 | ✅ | ✅ | ✅ |
